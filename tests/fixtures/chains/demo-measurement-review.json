@@ -1,0 +1,91 @@
+{
+  "title": "Invented example: demo-normverletzung-gunst",
+  "origin": "Invented test example; no research or user provenance.",
+  "rows": [
+    {
+      "key": "r1",
+      "id": "S-90016"
+    },
+    {
+      "key": "r2",
+      "id": "S-90012"
+    },
+    {
+      "key": "r3",
+      "id": "S-90017"
+    },
+    {
+      "key": "r4",
+      "draft": {
+        "text": "Je weniger Akzeptanz, desto weniger Unterstützung aus der Gruppe.",
+        "text_lang": "de",
+        "belege": []
+      }
+    }
+  ],
+  "transitions": [
+    {
+      "from": [
+        "r3"
+      ],
+      "to": "r4",
+      "type": "supports",
+      "note": "Invented test example; no research or user provenance.",
+      "roles": {
+        "r3": "Prämisse",
+        "r4": "Zusatzannahme"
+      }
+    }
+  ],
+  "families": [
+    {
+      "name": "Akzeptanz",
+      "spans": {
+        "r2": [
+          "Akzeptanz"
+        ],
+        "r3": [
+          "Akzeptanz"
+        ],
+        "r4": [
+          "Akzeptanz"
+        ]
+      }
+    },
+    {
+      "name": "Messabweichung",
+      "spans": {
+        "r1": [
+          "Messabweichung"
+        ],
+        "r3": [
+          "Messabweichung"
+        ],
+        "conclusion": [
+          "Messabweichung"
+        ]
+      }
+    }
+  ],
+  "wording": {
+    "r1": "sha256:c5bd0d01e89b3c0fcb2c3d13f20cdac90f12db1f9a81d5acbedf17eb6fa19feb",
+    "r2": "sha256:2ae632c578c1473b106143c44c526e8a846f80981a23794977c4ba9da2b4946d",
+    "r3": "sha256:39df34a9cf21afff3ffd8948cfd1b1c894e958fd6308490c56ede8c65d7fd6e8"
+  },
+  "conclusion": {
+    "text": "Je mehr Messabweichung, desto weniger Unterstützung aus der Gruppe.",
+    "text_lang": "de",
+    "from": [
+      "r3",
+      "r4"
+    ],
+    "open": [
+      "Zeile 4 ist noch nicht im Aussagewerk und nicht belegt.",
+      "Akzeptanz und Unterstützung aus der Gruppe sind verschiedene Begriffe; die Übertragung ist Zeile 4 selbst, keine Farbgleichheit."
+    ],
+    "roles": {
+      "r3": "Prämisse",
+      "r4": "vorgeschlagene Prämisse"
+    }
+  }
+}

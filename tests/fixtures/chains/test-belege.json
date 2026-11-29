@@ -1,0 +1,65 @@
+{
+  "title": "Invented example: test-belege",
+  "origin": "Invented test example; no research or user provenance.",
+  "rows": [
+    {
+      "key": "s1",
+      "id": "S-90016"
+    },
+    {
+      "key": "s2",
+      "id": "S-90012"
+    },
+    {
+      "key": "w1",
+      "ref": {
+        "list": "demo-liste",
+        "label": "01"
+      }
+    },
+    {
+      "key": "d1",
+      "draft": {
+        "text": "Projektleitung setzt dem Lernprojekt Ziele.",
+        "text_lang": "de",
+        "belege": [
+          {
+            "doc_id": "zot_000000000000900d",
+            "text_start": 101,
+            "text_end": 251,
+            "quote": "Projektleitung nennt hier eine erfundene Aufgabe: Termine für einen Lernversuch planen und die vereinbarten Arbeitsschritte nachvollziehbar verteilen."
+          },
+          {
+            "doc_id": "zot_000000000000900d",
+            "text_start": 501,
+            "text_end": 643,
+            "quote": "Koordination im erfundenen Projekt beginnt mit dem momentan dringendsten Versuch. Die Gruppe hält den vereinbarten Start im Versuchsplan fest."
+          }
+        ]
+      }
+    }
+  ],
+  "transitions": [
+    {
+      "from": [
+        "s1",
+        "w1"
+      ],
+      "to": "d1",
+      "type": "derived_from",
+      "roles": {
+        "d1": "Möglicher Schluss"
+      }
+    }
+  ],
+  "families": [
+    {
+      "name": "Projektleitung",
+      "spans": {
+        "d1": [
+          "Projektleitung"
+        ]
+      }
+    }
+  ]
+}

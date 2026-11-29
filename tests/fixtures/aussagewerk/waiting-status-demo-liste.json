@@ -1,0 +1,173 @@
+{
+  "ok": true,
+  "name": "demo-liste.md",
+  "state": "partly_entered",
+  "store": "/example/private-data/stores",
+  "problems": [],
+  "warnings": [],
+  "drafts": [
+    {
+      "label": "01",
+      "text": "Ein Beispielentwurf, der noch wartet.",
+      "record": {
+        "assessment": "Beispielbewertung.",
+        "belege": [],
+        "label": "01",
+        "origin": "Invented test example; no research or user provenance.",
+        "proposed": "agent_text",
+        "similar": [],
+        "statement_author": "llm",
+        "text": "Ein Beispielentwurf, der noch wartet.",
+        "text_lang": "de"
+      },
+      "state": "unreviewed",
+      "statement_id": null,
+      "replaced_by": null,
+      "closed_reason": null,
+      "answer": null,
+      "werkbank_url": "http://127.0.0.1:8796/liste/demo-liste.md#01"
+    },
+    {
+      "label": "02",
+      "text": "Ein erfundener Entwurf, den die nutzende Person markiert hat.",
+      "record": {
+        "assessment": "Beispielbewertung.",
+        "belege": [],
+        "label": "02",
+        "origin": "Invented test example; no research or user provenance.",
+        "proposed": "agent_text",
+        "similar": [],
+        "statement_author": "llm",
+        "text": "Ein erfundener Entwurf, den die nutzende Person markiert hat.",
+        "text_lang": "de"
+      },
+      "state": "marked",
+      "statement_id": null,
+      "replaced_by": null,
+      "closed_reason": null,
+      "answer": {
+        "enter": true
+      },
+      "werkbank_url": "http://127.0.0.1:8796/liste/demo-liste.md#02"
+    },
+    {
+      "label": "03",
+      "text": "Je mehr Messabweichung, desto weniger Akzeptanz.",
+      "record": {
+        "assessment": "Beispielbewertung.",
+        "belege": [],
+        "label": "03",
+        "origin": "Invented test example; no research or user provenance.",
+        "proposed": "agent_text",
+        "similar": [],
+        "statement_author": "llm",
+        "text": "Je mehr Messabweichung, desto weniger Akzeptanz.",
+        "text_lang": "de"
+      },
+      "state": "entered",
+      "statement_id": "S-90017",
+      "replaced_by": null,
+      "closed_reason": null,
+      "answer": null,
+      "werkbank_url": "http://127.0.0.1:8796/liste/demo-liste.md#03"
+    },
+    {
+      "label": "04",
+      "text": "Ein ersetzter Beispielentwurf.",
+      "record": {
+        "assessment": "Beispielbewertung.",
+        "belege": [],
+        "label": "04",
+        "origin": "Invented test example; no research or user provenance.",
+        "proposed": "agent_text",
+        "similar": [],
+        "statement_author": "llm",
+        "text": "Ein ersetzter Beispielentwurf.",
+        "text_lang": "de"
+      },
+      "state": "replaced",
+      "statement_id": null,
+      "replaced_by": "04b",
+      "closed_reason": null,
+      "answer": null,
+      "werkbank_url": "http://127.0.0.1:8796/liste/demo-liste.md#04"
+    },
+    {
+      "label": "04b",
+      "text": "Die neue Fassung des ersetzten Entwurfs.",
+      "record": {
+        "assessment": "Beispielbewertung.",
+        "belege": [],
+        "label": "04b",
+        "origin": "Invented test example; no research or user provenance.",
+        "proposed": "agent_text",
+        "similar": [],
+        "statement_author": "llm",
+        "text": "Die neue Fassung des ersetzten Entwurfs.",
+        "text_lang": "de"
+      },
+      "state": "unreviewed",
+      "statement_id": null,
+      "replaced_by": null,
+      "closed_reason": null,
+      "answer": null,
+      "werkbank_url": "http://127.0.0.1:8796/liste/demo-liste.md#04b"
+    },
+    {
+      "label": "05",
+      "text": "Ein geschlossener Beispielentwurf.",
+      "record": {
+        "assessment": "Beispielbewertung.",
+        "belege": [],
+        "label": "05",
+        "origin": "Invented test example; no research or user provenance.",
+        "proposed": "agent_text",
+        "similar": [],
+        "statement_author": "llm",
+        "text": "Ein geschlossener Beispielentwurf.",
+        "text_lang": "de"
+      },
+      "state": "closed",
+      "statement_id": null,
+      "replaced_by": null,
+      "closed_reason": "doppelt",
+      "answer": null,
+      "werkbank_url": "http://127.0.0.1:8796/liste/demo-liste.md#05"
+    }
+  ],
+  "werkbank_url": "http://127.0.0.1:8796/liste/demo-liste.md",
+  "verification": {
+    "state": "not_performed",
+    "supplied": 0,
+    "checked": 0,
+    "verified": 0,
+    "failed": 0
+  },
+  "werkbank_base_url": "http://127.0.0.1:8796",
+  "title": "Invented example: waiting-status-demo-liste",
+  "context": "Invented test example; no research or user provenance.",
+  "path": "/example/private-data/waiting/example.md",
+  "relative_path": "waiting/demo-liste.md",
+  "current_state": {
+    "revision": 1,
+    "answers": 1,
+    "entered": 1
+  },
+  "changes": {
+    "revision": 1,
+    "replaced": {
+      "04": "04b"
+    },
+    "closed": {
+      "05": "doppelt"
+    }
+  },
+  "counts": {
+    "unreviewed": 2,
+    "marked": 1,
+    "entered": 1,
+    "replaced": 1,
+    "closed": 1,
+    "open": 3
+  }
+}

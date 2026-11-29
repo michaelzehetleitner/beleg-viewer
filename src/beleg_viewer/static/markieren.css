@@ -1,0 +1,67 @@
+/* Marking passages (markieren.mjs): the Beleg layer, the floating button, the composition card.
+   Its own colour, a highlighter green (hue ~95°): apart from the Aussagewerk's amber, the
+   Belegwerk's blue, the notes' violet, the mismatch red, the find orange and the eight
+   Okabe–Ito family hues of the chain page (nearest: yellow #F0E442 at 56°, bluish green
+   #009E73 at 164°). The viewer page keeps its colours in either appearance, as viewer.css. */
+:root{--mk:#3f8f00; --mk-fill:rgba(80,191,0,.30); --mk-strong:rgba(80,191,0,.55); --mk-ink:#2f6a00; --mk-soft:#eef8e4}
+
+.hl.mk{background:var(--mk-fill)}
+.hl.mk.mk-hot{background:var(--mk-strong);box-shadow:0 0 0 1.5px var(--mk)}
+.sw.mk{background:var(--mk)}
+
+.mark-pop{position:fixed;z-index:55;display:flex;gap:8px;align-items:center;background:#1f2328;color:#f3f3f3;border-radius:8px;
+  padding:4px 5px 4px 4px;box-shadow:0 6px 20px rgba(0,0,0,.28);font-size:12.5px}
+.mark-pop .mk-take{background:var(--mk);border-color:var(--mk);color:#fff;font-weight:600;padding:3px 10px}
+.mark-pop .mk-take:hover{background:var(--mk-ink)}
+.mark-pop .mk-keys{color:#b9bcc2;font-size:11.5px;padding-right:4px}
+.mark-pop .mk-more,.mark-pop.shift .mk-one{display:none}
+.mark-pop.shift .mk-more{display:inline}
+.mark-pop.shift .mk-keys{color:#fff}
+
+.mk-row{display:flex;gap:10px;align-items:center;padding:7px 14px;border-bottom:1px solid var(--line);font-size:12px;color:var(--muted)}
+.mk-row button{flex:none;border-color:var(--mk);color:var(--mk-ink);background:var(--mk-soft);font-weight:600}
+
+.mk-links{position:absolute;left:0;top:0;pointer-events:none;overflow:visible;z-index:4}
+.mk-link{fill:none;stroke:var(--mk);stroke-width:1.4;opacity:.7}
+.mk-dot{fill:var(--mk);opacity:.85}
+.mk-link.mk-hot{opacity:1;stroke-width:2.4}
+.mk-layer{position:absolute;left:0;top:0;z-index:5}
+.pages.mk-open{padding-right:398px}
+.stage.marking .fcard{opacity:.35}
+.stage.marking .link,.stage.marking .link-dot{opacity:.1}
+
+.mk-card{position:absolute;width:300px;background:#fff;border:1px solid #cfd8c4;border-left:3px solid var(--mk);border-radius:8px;
+  padding:8px 10px 9px;font-size:12.5px;line-height:1.4;box-shadow:0 6px 22px rgba(0,0,0,.16);transition:top .15s}
+.mk-head{display:flex;align-items:center;gap:6px;font-size:11.5px;color:var(--mk-ink);text-transform:uppercase;letter-spacing:.04em}
+.mk-sp{flex:1}
+.mk-close{border:none;background:none;font-size:15px;line-height:1;padding:0 4px;color:var(--muted)}
+.mk-close.sure{font-size:11.5px;color:var(--bad);border:1px solid var(--bad);border-radius:5px;padding:1px 6px}
+.mk-text{display:block;width:100%;margin:6px 0 5px;font:13.5px/1.4 Georgia,"Times New Roman",serif;padding:5px 7px;border:1px solid #cfcac2;border-radius:6px;resize:vertical}
+.mk-text:focus{outline:2px solid var(--mk-fill);border-color:var(--mk)}
+.mk-lang{display:inline-flex;border:1px solid var(--line);border-radius:7px;overflow:hidden}
+.mk-lang button{border:none;border-radius:0;padding:1px 10px;font-size:12px}
+.mk-lang button+button{border-left:1px solid var(--line)}
+.mk-lang button[aria-pressed=true]{background:#1f2328;color:#fff}
+.mk-notice{margin:6px 0 0;font-size:12px}
+.mk-belege{margin:8px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}
+.mk-belege li{border:1px solid var(--line);border-radius:7px;padding:5px 7px;cursor:pointer;background:var(--mk-soft)}
+.mk-belege li:hover{border-color:var(--mk)}
+.mk-meta{display:flex;gap:6px;align-items:center;font-size:11.5px;color:var(--muted)}
+.mk-meta b{color:var(--ink);font-weight:600}
+.mk-check{font-weight:700}
+.mk-check.ok{color:var(--mk-ink)} .mk-check.bad,.mk-check.error{color:var(--bad)} .mk-check.pending{color:var(--muted)}
+.mk-rm{border:none;background:none;padding:0 3px;color:var(--muted);font-size:14px;line-height:1}
+.mk-rm:hover{color:var(--bad);background:none}
+.mk-quote{font-family:Georgia,"Times New Roman",serif;font-size:12.5px;color:#34373c;margin-top:2px}
+.mk-note{font-size:11px;color:var(--muted);margin-top:2px}
+.mk-hint{font-size:11.5px;color:var(--muted);margin:7px 0 0}
+.mk-json{margin-top:7px;font-size:12px}
+.mk-json summary{cursor:pointer;color:var(--muted)}
+.mk-json pre{font:11px/1.35 ui-monospace,Menlo,monospace;background:#1f2328;color:#e8e8e8;padding:8px;border-radius:6px;overflow:auto;max-height:260px;white-space:pre-wrap;word-break:break-word;margin:5px 0 0}
+.mk-actions{display:flex;gap:6px;margin-top:8px}
+.mk-go{background:var(--mk);border-color:var(--mk);color:#fff;font-weight:600}
+.mk-go:hover{background:var(--mk-ink)}
+.mk-go:disabled{background:#fff;color:var(--muted);border-color:var(--line)}
+.mk-why{font-size:11.5px;color:var(--muted);margin:5px 0 0;word-break:break-all}
+.mk-why code{font-size:11px}
+.mk-foot{font-size:11px;color:var(--muted);margin:6px 0 0;border-top:1px dashed var(--line);padding-top:5px}

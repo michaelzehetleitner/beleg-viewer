@@ -1,0 +1,873 @@
+{
+  "roots": [
+    "S-90016",
+    "S-90012",
+    "S-90017"
+  ],
+  "depth": 0,
+  "nodes": [
+    {
+      "id": "S-90016",
+      "available": true,
+      "text": "Je mehr Messabweichung, desto mehr Kritik.",
+      "status": "attested",
+      "discussable": true,
+      "statement_author": "mz",
+      "kind": "causal",
+      "home": "door",
+      "derivation": null,
+      "note": null,
+      "metadata": {
+        "text_lang": "de",
+        "composition": "atomic",
+        "origin": "Invented test example; no research or user provenance.",
+        "no_support_found": false
+      },
+      "terms": {},
+      "segmentation": null,
+      "belege": [],
+      "negative_findings": [],
+      "links": [
+        {
+          "link_type": "derived_from",
+          "direction": "outgoing",
+          "phrase": "abgeleitet aus",
+          "id": "S-90002",
+          "text": "Die anderen prüfen den abweichenden Messwert und dokumentieren ihre Kritik.",
+          "status": "attested",
+          "position": 1,
+          "available": true
+        },
+        {
+          "link_type": "derived_from",
+          "direction": "outgoing",
+          "phrase": "abgeleitet aus",
+          "id": "S-90014",
+          "text": "Ein abweichender Messwert liegt außerhalb des vereinbarten Prüfbereichs.",
+          "status": "attested",
+          "position": 2,
+          "available": true
+        },
+        {
+          "link_type": "derived_from",
+          "direction": "outgoing",
+          "phrase": "abgeleitet aus",
+          "id": "S-90013",
+          "text": "Ein Kommentar zur Abweichung zählt hier als Kritik.",
+          "status": "attested",
+          "position": 3,
+          "available": true
+        },
+        {
+          "link_type": "derived_from",
+          "direction": "outgoing",
+          "phrase": "abgeleitet aus",
+          "id": "S-90006",
+          "text": "Ein positiver Testzusammenhang erhält in diesem Beispiel das gleiche Vorzeichen.",
+          "status": "attested",
+          "position": 4,
+          "available": true
+        },
+        {
+          "link_type": "derived_from",
+          "direction": "incoming",
+          "phrase": "daraus abgeleitet",
+          "id": "S-90017",
+          "text": "Je mehr Messabweichung, desto weniger Akzeptanz.",
+          "status": "attested",
+          "position": 1,
+          "available": true
+        },
+        {
+          "link_type": "derived_from",
+          "direction": "incoming",
+          "phrase": "daraus abgeleitet",
+          "id": "S-90037",
+          "text": "Je weiter ein Messwert vom Prüfbereich entfernt ist, desto genauer prüft ihn die Gruppe.",
+          "status": "attested",
+          "position": 2,
+          "available": true
+        }
+      ],
+      "chain": {
+        "others": 42,
+        "reach": 7,
+        "upstream": [
+          {
+            "id": "S-90002",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90006",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90013",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90014",
+            "status": "attested",
+            "available": true
+          }
+        ],
+        "downstream": [
+          {
+            "id": "S-90017",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90037",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90018",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90019",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90038",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90020",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90022",
+            "status": "attested",
+            "available": true
+          }
+        ],
+        "lateral": [
+          {
+            "id": "S-90021",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90025",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90026",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90029",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90036",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90012",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "H2-066",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90007",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90010",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-11",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90005",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-12",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90028",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90032",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90004",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90023",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90001",
+            "status": "corrected",
+            "available": true
+          },
+          {
+            "id": "S-90015",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-10",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90031",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90034",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90011",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-84",
+            "status": "proposed",
+            "available": true
+          },
+          {
+            "id": "S-90030",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90033",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90035",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90039",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90003",
+            "status": "proposed",
+            "available": true
+          },
+          {
+            "id": "S-90008",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90009",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90027",
+            "status": "attested",
+            "available": true
+          }
+        ]
+      },
+      "distance": 0,
+      "expanded": false,
+      "cycle": false
+    },
+    {
+      "id": "S-90012",
+      "available": true,
+      "text": "Je größer die Kritik, desto geringer die Akzeptanz.",
+      "status": "attested",
+      "discussable": true,
+      "statement_author": "mz",
+      "kind": "causal",
+      "home": "door",
+      "derivation": null,
+      "note": null,
+      "metadata": {
+        "text_lang": "de",
+        "composition": "atomic",
+        "origin": "Invented test example; no research or user provenance.",
+        "no_support_found": true,
+        "status_note": "Invented test example; no research or user provenance."
+      },
+      "terms": {},
+      "segmentation": null,
+      "belege": [],
+      "negative_findings": [],
+      "links": [
+        {
+          "link_type": "derived_from",
+          "direction": "incoming",
+          "phrase": "daraus abgeleitet",
+          "id": "S-90017",
+          "text": "Je mehr Messabweichung, desto weniger Akzeptanz.",
+          "status": "attested",
+          "position": 2,
+          "available": true
+        },
+        {
+          "link_type": "derived_from",
+          "direction": "incoming",
+          "phrase": "daraus abgeleitet",
+          "id": "S-90038",
+          "text": "Je genauer das Protokoll, desto leichter lässt sich ein Test wiederholen.",
+          "status": "attested",
+          "position": 2,
+          "available": true
+        }
+      ],
+      "chain": {
+        "others": 42,
+        "reach": 9,
+        "upstream": [],
+        "downstream": [
+          {
+            "id": "S-90017",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90038",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90018",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90037",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90019",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90020",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90022",
+            "status": "attested",
+            "available": true
+          }
+        ],
+        "lateral": [
+          {
+            "id": "S-90016",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90013",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90023",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90002",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90006",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90014",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "H2-066",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90001",
+            "status": "corrected",
+            "available": true
+          },
+          {
+            "id": "S-90015",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90021",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90025",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90026",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90029",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90036",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90011",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90007",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90010",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-11",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90005",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-12",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90028",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90032",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90004",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-10",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90031",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90034",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-84",
+            "status": "proposed",
+            "available": true
+          },
+          {
+            "id": "S-90030",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90033",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90035",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90039",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90003",
+            "status": "proposed",
+            "available": true
+          },
+          {
+            "id": "S-90008",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90009",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90027",
+            "status": "attested",
+            "available": true
+          }
+        ]
+      },
+      "distance": 0,
+      "expanded": false,
+      "cycle": false
+    },
+    {
+      "id": "S-90017",
+      "available": true,
+      "text": "Je mehr Messabweichung, desto weniger Akzeptanz.",
+      "status": "attested",
+      "discussable": true,
+      "statement_author": "mz",
+      "kind": "causal",
+      "home": "door",
+      "derivation": null,
+      "note": null,
+      "metadata": {
+        "text_lang": "de",
+        "composition": "atomic",
+        "origin": "Invented test example; no research or user provenance.",
+        "no_support_found": false
+      },
+      "terms": {},
+      "segmentation": null,
+      "belege": [],
+      "negative_findings": [],
+      "links": [
+        {
+          "link_type": "derived_from",
+          "direction": "outgoing",
+          "phrase": "abgeleitet aus",
+          "id": "S-90016",
+          "text": "Je mehr Messabweichung, desto mehr Kritik.",
+          "status": "attested",
+          "position": 1,
+          "available": true
+        },
+        {
+          "link_type": "derived_from",
+          "direction": "outgoing",
+          "phrase": "abgeleitet aus",
+          "id": "S-90012",
+          "text": "Je größer die Kritik, desto geringer die Akzeptanz.",
+          "status": "attested",
+          "position": 2,
+          "available": true
+        },
+        {
+          "link_type": "derived_from",
+          "direction": "incoming",
+          "phrase": "daraus abgeleitet",
+          "id": "S-90018",
+          "text": "Je mehr Messabweichung, desto weniger Prüfstatus.",
+          "status": "attested",
+          "position": 1,
+          "available": true
+        },
+        {
+          "link_type": "derived_from",
+          "direction": "incoming",
+          "phrase": "daraus abgeleitet",
+          "id": "S-90037",
+          "text": "Je weiter ein Messwert vom Prüfbereich entfernt ist, desto genauer prüft ihn die Gruppe.",
+          "status": "attested",
+          "position": 1,
+          "available": true
+        }
+      ],
+      "chain": {
+        "others": 42,
+        "reach": 8,
+        "upstream": [
+          {
+            "id": "S-90012",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90016",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90002",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90006",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90013",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90014",
+            "status": "attested",
+            "available": true
+          }
+        ],
+        "downstream": [
+          {
+            "id": "S-90018",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90037",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90019",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90038",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90020",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90022",
+            "status": "attested",
+            "available": true
+          }
+        ],
+        "lateral": [
+          {
+            "id": "H2-066",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90023",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90021",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90025",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90026",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90029",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90036",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90001",
+            "status": "corrected",
+            "available": true
+          },
+          {
+            "id": "S-90015",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90007",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90010",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-11",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90005",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-12",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90028",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90032",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90004",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90011",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-10",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90031",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90034",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-84",
+            "status": "proposed",
+            "available": true
+          },
+          {
+            "id": "S-90030",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90033",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90035",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90039",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90003",
+            "status": "proposed",
+            "available": true
+          },
+          {
+            "id": "S-90008",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90009",
+            "status": "attested",
+            "available": true
+          },
+          {
+            "id": "S-90027",
+            "status": "attested",
+            "available": true
+          }
+        ]
+      },
+      "distance": 0,
+      "expanded": false,
+      "cycle": false
+    }
+  ],
+  "edges": [],
+  "warnings": []
+}

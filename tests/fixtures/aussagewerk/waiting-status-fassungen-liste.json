@@ -1,0 +1,223 @@
+{
+  "ok": true,
+  "name": "fassungen-liste.md",
+  "state": "partly_entered",
+  "store": "/example/private-data/stores",
+  "problems": [],
+  "warnings": [],
+  "drafts": [
+    {
+      "label": "F1",
+      "text": "Wer plant, verteilt die erfundenen Lernaufgaben.",
+      "text_lang": "de",
+      "wording": 3,
+      "wordings": [
+        {
+          "wording": 1,
+          "text": "Projektleitung setzt dem Lernprojekt Ziele.",
+          "text_lang": "de",
+          "by": "agent",
+          "where": null,
+          "where_detail": null,
+          "at": null
+        },
+        {
+          "wording": 2,
+          "text": "Projektleitung erlaubt, dem Lernprojekt Ziele zu setzen.",
+          "text_lang": "de",
+          "by": "mz",
+          "where": "werkbank",
+          "where_detail": null,
+          "at": "2025-01-01T12:00:00Z"
+        },
+        {
+          "wording": 3,
+          "text": "Wer plant, verteilt die erfundenen Lernaufgaben.",
+          "text_lang": "de",
+          "by": "mz",
+          "where": "viewer",
+          "where_detail": "Notiz beispiel",
+          "at": "2025-01-01T12:00:00Z"
+        }
+      ],
+      "mark_lapsed": false,
+      "record": {
+        "assessment": "Beispielbewertung.",
+        "belege": [
+          {
+            "doc_id": "zot_000000000000900d",
+            "text_start": 101,
+            "text_end": 251,
+            "quote": "Projektleitung nennt hier eine erfundene Aufgabe: Termine für einen Lernversuch planen und die vereinbarten Arbeitsschritte nachvollziehbar verteilen.",
+            "printed_pages": [
+              "303"
+            ],
+            "work": "Beispielautor (2020)"
+          }
+        ],
+        "label": "F1",
+        "origin": "Invented test example; no research or user provenance.",
+        "proposed": "agent_text",
+        "similar": [],
+        "text": "Projektleitung setzt dem Lernprojekt Ziele.",
+        "text_lang": "de"
+      },
+      "state": "marked",
+      "statement_id": null,
+      "replaced_by": null,
+      "closed_reason": null,
+      "answer": {
+        "enter": true,
+        "wording": 3
+      },
+      "werkbank_url": "http://127.0.0.1:8796/liste/fassungen-liste.md#F1"
+    },
+    {
+      "label": "F2",
+      "text": "Ein zweiter Entwurf, der wartet.",
+      "text_lang": "de",
+      "wording": 1,
+      "wordings": [
+        {
+          "wording": 1,
+          "text": "Ein zweiter Entwurf, der wartet.",
+          "text_lang": "de",
+          "by": "agent",
+          "where": null,
+          "where_detail": null,
+          "at": null
+        }
+      ],
+      "mark_lapsed": false,
+      "record": {
+        "assessment": "Beispielbewertung.",
+        "belege": [],
+        "label": "F2",
+        "origin": "Invented test example; no research or user provenance.",
+        "proposed": "agent_text",
+        "similar": [],
+        "text": "Ein zweiter Entwurf, der wartet.",
+        "text_lang": "de"
+      },
+      "state": "unreviewed",
+      "statement_id": null,
+      "replaced_by": null,
+      "closed_reason": null,
+      "answer": null,
+      "werkbank_url": "http://127.0.0.1:8796/liste/fassungen-liste.md#F2"
+    },
+    {
+      "label": "F3",
+      "text": "Je mehr Messabweichung, desto weniger Akzeptanz.",
+      "text_lang": "de",
+      "wording": 1,
+      "wordings": [
+        {
+          "wording": 1,
+          "text": "Je mehr Messabweichung, desto weniger Akzeptanz.",
+          "text_lang": "de",
+          "by": "agent",
+          "where": null,
+          "where_detail": null,
+          "at": null
+        }
+      ],
+      "mark_lapsed": false,
+      "record": {
+        "assessment": "Beispielbewertung.",
+        "belege": [],
+        "label": "F3",
+        "origin": "Invented test example; no research or user provenance.",
+        "proposed": "agent_text",
+        "similar": [],
+        "text": "Je mehr Messabweichung, desto weniger Akzeptanz.",
+        "text_lang": "de"
+      },
+      "state": "entered",
+      "statement_id": "S-90017",
+      "replaced_by": null,
+      "closed_reason": null,
+      "answer": null,
+      "werkbank_url": "http://127.0.0.1:8796/liste/fassungen-liste.md#F3"
+    },
+    {
+      "label": "F4",
+      "text": "Ein ersetzter Entwurf.",
+      "text_lang": "de",
+      "wording": 1,
+      "wordings": [
+        {
+          "wording": 1,
+          "text": "Ein ersetzter Entwurf.",
+          "text_lang": "de",
+          "by": "agent",
+          "where": null,
+          "where_detail": null,
+          "at": null
+        }
+      ],
+      "mark_lapsed": false,
+      "record": {
+        "assessment": "Beispielbewertung.",
+        "belege": [],
+        "label": "F4",
+        "origin": "Invented test example; no research or user provenance.",
+        "proposed": "agent_text",
+        "similar": [],
+        "text": "Ein ersetzter Entwurf.",
+        "text_lang": "de"
+      },
+      "state": "replaced",
+      "statement_id": null,
+      "replaced_by": "F4b",
+      "closed_reason": null,
+      "answer": null,
+      "werkbank_url": "http://127.0.0.1:8796/liste/fassungen-liste.md#F4"
+    },
+    {
+      "label": "F5",
+      "text": "Ein geschlossener Entwurf.",
+      "text_lang": "de",
+      "wording": 1,
+      "wordings": [
+        {
+          "wording": 1,
+          "text": "Ein geschlossener Entwurf.",
+          "text_lang": "de",
+          "by": "agent",
+          "where": null,
+          "where_detail": null,
+          "at": null
+        }
+      ],
+      "mark_lapsed": false,
+      "record": {
+        "assessment": "Beispielbewertung.",
+        "belege": [],
+        "label": "F5",
+        "origin": "Invented test example; no research or user provenance.",
+        "proposed": "agent_text",
+        "similar": [],
+        "text": "Ein geschlossener Entwurf.",
+        "text_lang": "de"
+      },
+      "state": "closed",
+      "statement_id": null,
+      "replaced_by": null,
+      "closed_reason": "doppelt",
+      "answer": null,
+      "werkbank_url": "http://127.0.0.1:8796/liste/fassungen-liste.md#F5"
+    }
+  ],
+  "werkbank_url": "http://127.0.0.1:8796/liste/fassungen-liste.md",
+  "current_state": {
+    "revision": 0,
+    "answers": 1,
+    "entered": 1,
+    "wordings": 2
+  },
+  "counts": {
+    "drafts": 5,
+    "entered": 1
+  }
+}

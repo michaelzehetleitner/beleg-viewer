@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Replace every /ABSOLUTE/PATH placeholder. launchd does not expand ~ or $HOME.
+         Use a private profile in BELEGWERK_DATA. This example serves loopback only. -->
+    <key>Label</key><string>org.example.beleg-viewer</string>
+    <key>ProgramArguments</key>
+    <array><string>/ABSOLUTE/PATH/TO/beleg-viewer/.venv/bin/beleg-viewer</string></array>
+    <key>WorkingDirectory</key><string>/ABSOLUTE/PATH/TO/beleg-viewer</string>
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>BELEGWERK_DATA</key><string>/ABSOLUTE/PATH/TO/private-data</string>
+        <key>AUSSAGEWERK_DOOR</key><string>/ABSOLUTE/PATH/TO/aussagewerk/system/aussagewerk.py</string>
+        <key>AUSSAGEWERK_STORE</key><string>/ABSOLUTE/PATH/TO/private-data/aussagewerk/stores</string>
+        <key>PYTHONDONTWRITEBYTECODE</key><string>1</string>
+    </dict>
+    <key>RunAtLoad</key><true/>
+    <key>KeepAlive</key><true/>
+    <key>StandardOutPath</key><string>/ABSOLUTE/PATH/TO/private-data/logs/beleg-viewer.log</string>
+    <key>StandardErrorPath</key><string>/ABSOLUTE/PATH/TO/private-data/logs/beleg-viewer.log</string>
+</dict>
+</plist>

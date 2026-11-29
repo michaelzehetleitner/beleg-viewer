@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beleg-Viewer</title>
+<style>
+  body{font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;color:#1f2328;background:#f6f5f2;margin:0;padding:32px 16px}
+  main{max-width:720px;margin:0 auto}
+  code{font:13px ui-monospace,Menlo,monospace;background:#ebe8e2;padding:1px 5px;border-radius:4px}
+  li{margin:6px 0}
+</style>
+<script type="module">
+  // The page's words in the profile's domain variant (wording.mjs); without an answer, as written.
+  import { SETTINGS, loadSettings } from "/static/settings.mjs";
+  import { applyWording } from "/static/wording.mjs";
+  loadSettings().then(() => applyWording(document, SETTINGS.variant));
+</script>
+</head>
+<body>
+<main>
+  <h1>Beleg-Viewer</h1>
+  <p>Zeigt das PDF eines <span data-t="papers">Papers</span> mit den Stellen aus dem Belegwerk, dem Aussagewerk und den <span data-t="agentNotes">Notizen von Agenten</span>, dazu Aussagenketten. Neue Fassungen einer Aussage kann der Eigentümer an das Aussagewerk schicken.</p>
+  <p>Geöffnet wird ein <span data-t="paper">Paper</span> über seine Adresse:</p>
+  <ul>
+    <li><code>/viewer/&lt;doc_id&gt;#kapitel</code> — das <span data-t="paper">Paper</span> lesen, mit allen Aussagen dazu</li>
+    <li><code>/viewer/&lt;doc_id&gt;#stelle=&lt;start&gt;:&lt;end&gt;</code> — eine Stelle, die ein <span data-t="thread">Thread</span> übergibt</li>
+    <li><code>/viewer/&lt;doc_id&gt;#aussage=&lt;S-…&gt;</code> — eine Aussage aus dem Aussagewerk</li>
+    <li><code>/viewer/&lt;doc_id&gt;#suche=&lt;Anfrage&gt;</code> — im <span data-t="paper">Paper</span> suchen</li>
+    <li><code>/viewer/&lt;doc_id&gt;#notiz=&lt;Dateiname&gt;</code> — die <span data-t="agentNote">Notiz eines Agenten</span></li>
+    <li><code>/viewer/&lt;doc_id&gt;+&lt;doc_id&gt;+…#kapitel</code> — <span data-t="home.multi">mehrere Dokumente in einem Scroll, etwa die Kapitel eines Buchs</span>; <code>#stelle=</code> und <code>#suche=</code> nennen ihr Dokument mit <code>&lt;doc_id&gt;:</code> davor, sonst gilt das erste</li>
+  </ul>
+  <p>Eine <span data-t="agentChain">Aussagenkette eines Agenten</span>, mit ihren Belegen:</p>
+  <ul>
+    <li><code>/kette/&lt;Dateiname&gt;</code> — eine Kette aus dem Ordner <code>chains/</code></li>
+  </ul>
+</main>
+</body>
+</html>

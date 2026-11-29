@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beleg-Viewer</title>
+<link rel="stylesheet" href="/static/viewer.css">
+<link rel="stylesheet" href="/static/fassung.css">
+<script type="module" src="/static/main.mjs"></script>
+</head>
+<body>
+<header>
+  <div class="doc"><b id="doc-title">…</b><small id="doc-sub"></small></div>
+  <div class="find-bar" id="find-bar" role="search" hidden>
+    <input id="find-input" type="search" placeholder="Im PDF finden" autocomplete="off" aria-label="Im PDF finden">
+    <span id="find-count" aria-live="polite"></span>
+    <button id="find-prev" aria-label="voriger Fund">‹</button><button id="find-next" aria-label="nächster Fund">›</button>
+    <button id="find-close" aria-label="Suche im PDF schließen">×</button>
+  </div>
+  <div class="pageinfo" id="pageinfo"></div>
+  <button id="t-find" title="Im PDF finden (Cmd/Strg+F): die Zeichen auf den Seiten, nicht das Belegwerk">Finden</button>
+  <button class="toggle" id="t-thumbs" aria-pressed="false" title="Seitenminiaturen statt der Leiste links: jede Seite klein, mit den markierten Stellen der gezeigten Ebenen">Miniaturen</button>
+  <button class="toggle" id="t-floats" aria-pressed="true" title="Aussage- und Notizkarten neben der Seite, mit Linien zu ihren Belegstellen">Karten am Rand</button>
+  <button class="toggle" id="t-panel" aria-pressed="true" title="Liste rechts ein- oder ausblenden">Seitenleiste</button>
+  <div class="zoom"><button id="zout" aria-label="Verkleinern">−</button><span id="zlvl">100 %</span><button id="zin" aria-label="Vergrößern">+</button><button id="zfit">Breite</button></div>
+</header>
+<main>
+  <nav class="rail" id="rail" aria-label="Seitenübersicht"></nav>
+  <nav class="thumbs" id="thumbs" aria-label="Seitenminiaturen" hidden></nav>
+  <section class="stage" id="stage">
+    <div class="banner" id="banner"></div>
+    <div class="pages" id="pages"><div class="loading">PDF wird geladen …</div></div>
+  </section>
+  <aside class="panel">
+    <div class="tabs" role="tablist">
+      <button role="tab" data-tab="aw"><span class="sw aw"></span>Aussagewerk</button>
+      <button role="tab" data-tab="bw"><span class="sw bw"></span>Belegwerk</button>
+      <button role="tab" data-tab="nt"><span class="sw nt"></span>Notiz</button>
+    </div>
+    <div class="layers">
+      <span>Zeigen:</span>
+      <label><input type="checkbox" id="lay-aw" checked><span class="sw aw"></span>Aussagewerk</label>
+      <label><input type="checkbox" id="lay-bw" checked><span class="sw bw"></span>Belegwerk</label>
+      <label><input type="checkbox" id="lay-nt" checked><span class="sw nt"></span>Notiz</label>
+    </div>
+    <div class="body" id="body-aw"></div>
+    <div class="body" id="body-bw" hidden></div>
+    <div class="body" id="body-nt" hidden></div>
+  </aside>
+</main>
+<div class="tip" id="tip"></div>
+<div class="toast" id="toast"></div>
+<div class="mark-pop" id="mark-pop" hidden></div>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title data-t="chain">Aussagenkette</title>
+<link rel="stylesheet" href="/static/viewer.css">
+<link rel="stylesheet" href="/static/kette.css">
+<link rel="stylesheet" href="/static/fassung.css">
+<script type="module" src="/static/kette.mjs"></script>
+</head>
+<body class="k-page">
+<div class="k-head">
+  <div class="k-titles">
+    <div class="k-kicker"><span data-t="chain">Aussagenkette</span> · <span id="k-file"></span></div>
+    <h1 id="k-title">…</h1>
+    <p class="k-origin" id="k-origin"></p>
+  </div>
+  <div class="k-tools">
+    <button type="button" id="k-toggle-cards" aria-pressed="true" title="Belegkarten neben den Zeilen, mit Linien zu ihrer Zeile">Belegkarten</button>
+  </div>
+</div>
+<div class="k-main">
+  <div id="k-error" class="k-error" hidden></div>
+  <div id="k-warnings"></div>
+  <div id="k-legend"></div>
+  <!-- Only the justification blocks (read-only viewer boundary), the Beleg cards beside them. -->
+  <div class="k-stage" id="k-stage">
+    <div class="k-blocks" id="k-blocks" aria-label="Begründungsblöcke"></div>
+    <div class="k-cards" aria-label="Belege der Zeilen"></div>
+    <svg class="k-links" aria-hidden="true"></svg>
+  </div>
+  <p class="k-cost" id="k-cost"></p>
+</div>
+</body>
+</html>

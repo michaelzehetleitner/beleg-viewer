@@ -1,0 +1,21 @@
+# Private local data and configuration
+/notes/
+/chains/
+/var/
+/data/
+/output/
+/tmp/
+.scratch/
+profile.toml
+.env
+.env.*
+!.env.example
+# Local environments, caches and build output
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+/build/
+dist/
+.DS_Store

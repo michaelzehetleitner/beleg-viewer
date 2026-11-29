@@ -1,0 +1,46 @@
+{
+  "title": "Invented example: test-fassungen",
+  "origin": "Invented test example; no research or user provenance.",
+  "rows": [
+    {
+      "key": "s1",
+      "id": "S-90016"
+    },
+    {
+      "key": "w1",
+      "ref": {
+        "list": "fassungen-liste",
+        "label": "F1"
+      }
+    },
+    {
+      "key": "w2",
+      "ref": {
+        "list": "fassungen-liste",
+        "label": "F3"
+      }
+    }
+  ],
+  "transitions": [
+    {
+      "from": [
+        "s1"
+      ],
+      "to": "w1",
+      "type": "supports"
+    }
+  ],
+  "conclusion": {
+    "ref": {
+      "list": "fassungen-liste",
+      "label": "F2"
+    },
+    "from": [
+      "s1",
+      "w1"
+    ],
+    "open": [
+      "eine offene Annahme"
+    ]
+  }
+}

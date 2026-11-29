@@ -1,0 +1,30 @@
+/* A draft's sentence with its Fassungen (fassung.mjs): on the viewer's note cards and on the
+   chain page. The viewer's page keeps its light colours; the chain page follows light and dark
+   through its --k-* tokens (viewer.css). */
+.fz{--fz-ink:var(--ink);--fz-muted:var(--muted);--fz-rule:var(--line);--fz-paper:#fff;--fz-warn:var(--bad);
+  --fz-warn-soft:#fdeceb;--fz-accent:var(--nt)}
+.k-page .fz{--fz-ink:var(--k-ink);--fz-muted:var(--k-subtle);--fz-rule:var(--k-rule);--fz-paper:var(--k-paper);
+  --fz-warn:var(--k-warn);--fz-warn-soft:var(--k-warn-soft);--fz-accent:var(--k-focus)}
+.fz{cursor:auto}
+.fz-bar{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;margin-top:5px;font-size:12px;color:var(--fz-muted)}
+.fz-bar button{font-size:12px;padding:1px 9px}
+.fz-text{display:block;width:100%;font:inherit;color:var(--fz-ink);background:var(--fz-paper);border:1px solid var(--fz-rule);
+  border-radius:6px;padding:6px 8px;resize:vertical;min-height:4.5em}
+.fz-text:focus{outline:2px solid var(--fz-accent);outline-offset:0}
+.fz-msg{font-size:12px;margin-top:4px;color:var(--fz-muted)}
+.fz-msg.warn{color:var(--fz-warn)}
+.fz-conflict{margin-top:6px;padding:6px 9px;border-left:3px solid var(--fz-warn);background:var(--fz-warn-soft);color:var(--fz-ink);
+  border-radius:4px;font-size:12.5px}
+.fz-conflict .fz-newer{margin:3px 0;font-style:italic}
+.fz-conflict button{margin-top:4px;font-size:12px}
+.fz-fold{margin-top:5px;font-size:12px}
+.fz-fold summary{cursor:pointer;color:var(--fz-muted)}
+.fz-fold ol{margin:4px 0 0;padding-left:1.4em}
+.fz-fold li{margin:4px 0}
+.fz-head{display:block;color:var(--fz-muted);font-size:11.5px}
+.fz-old{display:block;color:var(--fz-ink)}
+/* the viewer's note card */
+.nt-words.none{color:var(--muted);font-style:italic}
+.nt-comment{margin-top:6px;font-size:12.5px;color:var(--muted);cursor:auto}
+.nt-legacy{margin-top:4px;font-size:12px;color:var(--muted);font-style:italic}
+.fcard .fz-open{font-size:11px;padding:0 8px;margin-top:2px}
